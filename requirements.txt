@@ -1,4 +1,5 @@
-langchain_openai 
+langchain_openai
+langchain-ollama
 langchain_core
 python-dotenv
 streamlit
@@ -12,7 +13,6 @@ pypdf
 chromadb
 faiss-cpu
 groq
-cassio
 beautifulsoup4
 langchain-groq
 wikipedia
@@ -20,5 +20,4 @@ arxiv
 langchainhub
 sentence_transformers
 PyPDF2
-langchain-objectbox
 packaging
